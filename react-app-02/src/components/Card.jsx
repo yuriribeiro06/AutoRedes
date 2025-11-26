@@ -1,0 +1,30 @@
+import './Card.css';
+
+function Card({ car }) {
+
+    return(
+        <div className="card">
+             <h2>{car.model}</h2>
+            <ul> 
+                <li> 
+                    <span> Marca: </span>{car.brand}
+                </li>
+                <li>
+                    <span>Categoria:</span> {car.category}
+                </li>
+                <li> 
+                    <span>Ano:</span> {car.year}
+                </li>
+                <li> 
+                    <span>Km:</span> {car.km}
+                </li>
+                <li>
+                    <span>Preço:</span> {car.price}
+                </li>
+            </ul>
+        </div>
+    );
+
+}
+
+export default Card;
